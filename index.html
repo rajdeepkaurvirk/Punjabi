@@ -74,59 +74,49 @@ html,body {
   max-width:980px;
 }
 
-/* PAGE 1 - FAMILY INVITATION */
-
+/*/* PAGE 1 - FAMILY INVITATION */
 
 #p1 {
   background-image:url('photo-output.jpeg');
-  background-position:center center;
-  background-size:cover;
+  background-position:center 30%;
 }
 
-/* Keep the family photographs unobstructed */
 #p1::before {
-  background:linear-gradient(
-    to bottom,
-    transparent 0%,
-    transparent 75%,
-    rgba(28,14,5,.22) 100%
+  background:radial-gradient(
+    ellipse at center,
+    rgba(28,14,5,.62) 0%,
+    rgba(28,14,5,.42) 55%,
+    rgba(28,14,5,.12) 100%
   );
 }
 
 #p1 .inner {
-  position:absolute;
-  left:14px;
-  right:14px;
-  bottom:calc(env(safe-area-inset-bottom) + 12px);
-  width:auto;
-  max-width:850px;
-  margin:0 auto;
-
   display:flex;
   flex-direction:column;
   align-items:center;
   justify-content:center;
+  max-width:850px;
 }
 
 /* Family introduction */
 .family-intro {
   font-family:var(--serif);
-  font-size:clamp(.85rem,3.5vw,1.4rem);
+  font-size:clamp(1.15rem,3.8vw,1.65rem);
   font-weight:500;
   letter-spacing:.09em;
   color:var(--champagne);
-  margin-bottom:5px;
+  margin-bottom:clamp(12px,3vh,25px);
 }
 
 /* Invitation wording */
 .invitation-line {
   font-family:var(--serif);
   font-style:italic;
-  font-size:clamp(.8rem,3vw,1.2rem);
-  line-height:1.2;
+  font-size:clamp(1.05rem,3.5vw,1.45rem);
+  line-height:1.35;
   color:var(--cream);
   max-width:390px;
-  margin-bottom:6px;
+  margin-bottom:clamp(15px,3vh,25px);
 }
 
 /* Names */
@@ -134,45 +124,41 @@ html,body {
   font-family:var(--script);
   font-weight:400;
   color:var(--ivory);
-  line-height:1;
-  font-size:clamp(1.6rem,7.5vw,4.8rem);
+  line-height:1.08;
+  font-size:clamp(1.5rem,8.2vw,6rem);
   white-space:nowrap;
-  margin:0;
+  margin:.04em 0;
 }
 
 .amp {
   font-family:var(--script);
   color:var(--champagne);
-  font-size:clamp(1.5rem,5vw,2.8rem);
+  font-size:clamp(2rem,7vw,4rem);
   line-height:1;
   margin:0;
 }
 
 .rule {
-  width:min(160px,45%);
+  width:min(220px,50%);
   height:1px;
-  margin:8px auto;
-  background:linear-gradient(
-    90deg,
-    transparent,
-    var(--gold),
-    transparent
-  );
+  margin:clamp(18px,3.5vh,30px) auto;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent);
   border:0;
 }
 
 .date {
   font-family:var(--sans);
   font-weight:400;
-  letter-spacing:.25em;
+  letter-spacing:.32em;
   text-transform:uppercase;
-  font-size:clamp(.7rem,2.4vw,1rem);
+  font-size:clamp(.8rem,2.6vw,1.15rem);
   color:var(--ivory);
 }
 
-#p1 .t-shadow {
-  text-shadow:0 2px 12px rgba(20,10,3,.9);
+.t-shadow {
+  text-shadow:0 2px 18px rgba(40,20,5,.55);
 }
+
 /* PAGE 2 */
 
 #p2 {
