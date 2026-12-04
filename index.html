@@ -38,7 +38,9 @@ html,body{height:100%;overflow:hidden;background:#2a1809;color:var(--ivory);font
 .date{font-family:var(--sans);font-weight:400;letter-spacing:.32em;text-transform:uppercase;font-size:clamp(.8rem,2.6vw,1.15rem);color:var(--ivory)}
 h2{font-family:var(--serif);font-weight:500;color:var(--ivory)}
 .h-script{font-family:var(--script);font-weight:400;font-size:clamp(2.8rem,11vw,5.5rem);line-height:1.1;color:var(--ivory)}
-.sub{font-family:var(--serif);font-style:italic;font-size:clamp(1.05rem,3.4vw,1.45rem);color:var(--champagne);margin-top:.4em;line-height:1.4}
+.sub{font-family:var(--serif);font-style:italic;font-size:clamp(1.05rem,3.4vw,1.45rem);color:var(--champagne);margin-top:.4em}
+
+/* countdown */
 .cd{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(8px,2.5vw,28px);margin:clamp(22px,5vh,48px) auto 0;max-width:720px}
 .unit{position:relative;aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .unit svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
@@ -47,6 +49,8 @@ h2{font-family:var(--serif);font-weight:500;color:var(--ivory)}
 .unit .bar{fill:none;stroke:var(--champagne);stroke-linecap:round;transition:stroke-dashoffset .6s linear}
 .num{position:relative;font-family:var(--serif);font-weight:500;font-size:clamp(1.5rem,7.2vw,3.4rem);line-height:1;font-variant-numeric:tabular-nums;color:var(--ivory)}
 .lab{position:relative;margin-top:.5em;font-size:clamp(.5rem,1.9vw,.72rem);letter-spacing:.2em;text-transform:uppercase;color:var(--champagne)}
+
+/* events */
 #p3 .inner{max-width:1000px}
 .events{display:flex;flex-direction:column;align-items:center;gap:clamp(10px,2.2vh,22px);margin-top:clamp(10px,2.5vh,26px);
   background:rgba(48,26,10,.38);border:1px solid rgba(232,207,155,.35);padding:clamp(14px,3vh,34px) clamp(14px,4vw,40px);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
@@ -61,15 +65,19 @@ address b{display:block;font-weight:500;color:var(--ivory)}
   background:transparent;border:1px solid var(--gold);padding:.85em 1.2em;cursor:pointer;transition:background .25s,color .25s}
 .btn:hover,.btn:focus-visible{background:var(--champagne);color:var(--bronze);outline:none}
 .vdiv{width:min(160px,40%);height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);flex:none}
+
+/* closing + contact */
 #p4{align-items:stretch}
 #p4 .inner{display:flex;flex-direction:column;justify-content:space-between;height:100%;max-width:760px;margin:0 auto}
 .closing{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center}
-.closing .sub{max-width:520px;font-size:clamp(1.15rem,4vw,1.7rem);line-height:1.5}
+.closing .sub{max-width:480px;font-size:clamp(1.15rem,4vw,1.7rem);line-height:1.5}
 .sign .rule{margin:0 auto clamp(10px,2vh,18px)}
 .sign-note{font-family:var(--serif);font-style:italic;font-size:clamp(.95rem,3vw,1.15rem);color:var(--champagne);margin-bottom:clamp(10px,2vh,16px)}
 .sign-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px clamp(10px,4vw,40px);padding-bottom:6px}
 .person h2{font-size:clamp(1.05rem,4.2vw,1.55rem)}
 .person a{display:inline-block;margin-top:.3em;font-weight:300;letter-spacing:.06em;font-size:clamp(.88rem,3.5vw,1.1rem);color:var(--champagne);text-decoration:none;border-bottom:1px solid rgba(201,164,92,.6);padding-bottom:2px;white-space:nowrap}
+
+/* nav */
 .dots{position:fixed;right:max(12px,env(safe-area-inset-right));top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:14px;z-index:10}
 .dots button{width:9px;height:9px;border-radius:50%;border:1px solid var(--champagne);background:transparent;cursor:pointer;padding:0;transition:.3s}
 .dots button.on{background:var(--champagne);transform:scale(1.25)}
@@ -79,6 +87,7 @@ address b{display:block;font-weight:500;color:var(--ivory)}
 #down{bottom:calc(env(safe-area-inset-bottom) + 4px);animation:nudge 2.6s ease-in-out infinite}
 .arrow.hide{opacity:0;pointer-events:none}
 @keyframes nudge{50%{transform:translate(-50%,5px)}}
+
 @media (min-width:860px){
   .events{flex-direction:row;align-items:stretch;gap:clamp(24px,4vw,56px);max-width:960px;margin-left:auto;margin-right:auto}
   .vdiv{width:1px;height:auto;min-height:100%;background:linear-gradient(transparent,var(--gold),transparent)}
@@ -92,9 +101,10 @@ address b{display:block;font-weight:500;color:var(--ivory)}
 </head>
 <body>
 <main id="deck">
-<section class="page" id="p1" aria-label="Wedding invitation">
+
+<section class="page" id="p1" aria-label="Wedding announcement">
   <div class="inner t-shadow">
-    <p class="formal">With the blessings of Waheguru and our elders</p>
+    <p class="formal">Together with their families</p>
     <h1 class="names">Rajdeep Kaur Virk</h1>
     <div class="amp">&amp;</div>
     <h1 class="names">Inderjeet Singh Sangha</h1>
@@ -102,10 +112,11 @@ address b{display:block;font-weight:500;color:var(--ivory)}
     <p class="date">May 2, 2027</p>
   </div>
 </section>
+
 <section class="page" id="p2" aria-label="Countdown">
   <div class="inner t-shadow">
     <h2 class="h-script">Save the Date</h2>
-    <p class="sub">The Virk and Sangha families warmly invite you to share in this joyous occasion.</p>
+    <p class="sub">Counting down to the wedding celebration</p>
     <div class="cd" role="timer" aria-live="off">
       <div class="unit"><svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="46"/><circle class="bar" id="rd" cx="50" cy="50" r="46"/></svg><span class="num" id="d">00</span><span class="lab">Days</span></div>
       <div class="unit"><svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="46"/><circle class="bar" id="rh" cx="50" cy="50" r="46"/></svg><span class="num" id="h">00</span><span class="lab">Hours</span></div>
@@ -114,6 +125,7 @@ address b{display:block;font-weight:500;color:var(--ivory)}
     </div>
   </div>
 </section>
+
 <section class="page" id="p3" aria-label="Wedding celebrations">
   <div class="inner t-shadow">
     <h2 class="h-script">Wedding Celebrations</h2>
@@ -124,29 +136,30 @@ address b{display:block;font-weight:500;color:var(--ivory)}
         <p class="ev-time">6:00 PM</p>
         <address><b>The Empress Palace Ballroom</b>8166 128 St #201<br>Surrey, BC V3W 1R1</address>
         <div class="actions">
-          <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=8166+128+St+%23201+Surrey+BC+V3W+1R1">View Location</a>
+          <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=8166+128+St+%23201+Surrey+BC+V3W+1R1">View Location</a>
           <button class="btn" type="button" data-ev="jaggo">Add to Calendar</button>
         </div>
       </article>
       <div class="vdiv" aria-hidden="true"></div>
       <article class="event">
-        <h2>Anand Karaj</h2>
+        <h2>Wedding Ceremony</h2>
         <p class="ev-date">Sunday, May 2, 2027</p>
         <p class="ev-time">9:00 AM</p>
         <address><b>Akali Singh Sikh Society</b>1890 Skeena St<br>Vancouver, BC V5M 4L3</address>
         <div class="actions">
-          <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=1890+Skeena+St+Vancouver+BC+V5M+4L3">View Location</a>
+          <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=1890+Skeena+St+Vancouver+BC+V5M+4L3">View Location</a>
           <button class="btn" type="button" data-ev="wedding">Add to Calendar</button>
         </div>
       </article>
     </div>
   </div>
 </section>
-<section class="page" id="p4" aria-label="Family invitation and contact information">
+
+<section class="page" id="p4" aria-label="Closing and contact information">
   <div class="inner t-shadow">
     <div class="closing">
-      <h2 class="h-script">The Virk &amp; Sangha Families</h2>
-      <p class="sub">cordially invite you to join them in celebrating this joyous occasion. Your presence and blessings would be a cherished part of the celebration.</p>
+      <h2 class="h-script">The Virk Family</h2>
+      <p class="sub">is honoured to invite you to the celebrations and looks forward to seeing you.</p>
     </div>
     <footer class="sign">
       <hr class="rule">
@@ -159,11 +172,14 @@ address b{display:block;font-weight:500;color:var(--ivory)}
   </div>
 </section>
 </main>
+
 <nav class="dots" id="dots" aria-label="Pages"></nav>
 <button class="arrow hide" id="up" aria-label="Previous page"><svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg></button>
 <button class="arrow" id="down" aria-label="Next page"><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></button>
+
 <script>
 (function(){
+  /* ---------- Navigation ---------- */
   var deck=document.getElementById('deck'), N=4, cur=0, lock=false;
   var dotsEl=document.getElementById('dots'), up=document.getElementById('up'), down=document.getElementById('down');
   for(var i=0;i<N;i++){(function(i){var b=document.createElement('button');b.setAttribute('aria-label','Go to page '+(i+1));b.onclick=function(){go(i)};dotsEl.appendChild(b)})(i)}
@@ -192,7 +208,8 @@ address b{display:block;font-weight:500;color:var(--ivory)}
   up.onclick=function(){go(cur-1)};down.onclick=function(){go(cur+1)};
   window.addEventListener('resize',function(){lock=false;go(cur)});
   go(0);
-  /* Countdown (May 2, 2027, 9:00 AM PDT = 16:00 UTC) */
+
+  /* ---------- Countdown (May 2, 2027, 9:00 AM PDT = 16:00 UTC) ---------- */
   var target=Date.UTC(2027,4,2,16,0,0), C=2*Math.PI*46;
   var el={d:d_('d'),h:d_('h'),m:d_('m'),s:d_('s')}, ring={d:d_('rd'),h:d_('rh'),m:d_('rm'),s:d_('rs')};
   function d_(id){return document.getElementById(id)}
@@ -206,10 +223,11 @@ address b{display:block;font-weight:500;color:var(--ivory)}
     setRing('d',d/365);setRing('h',h/24);setRing('m',m/60);setRing('s',s/60);
   }
   tick();setInterval(tick,1000);
-  /* Calendar (.ics, times in UTC) */
+
+  /* ---------- Calendar (.ics, times in UTC) ---------- */
   var EV={
-    jaggo:{title:'Jaggo',start:'20270501T010000Z',end:'20270501T040000Z',loc:'The Empress Palace Ballroom, 8166 128 St #201, Surrey, BC V3W 1R1'},
-    wedding:{title:'Anand Karaj',start:'20270502T160000Z',end:'20270502T190000Z',loc:'Akali Singh Sikh Society, 1890 Skeena St, Vancouver, BC V5M 4L3'}
+    jaggo:{title:'Jaggo',start:'20270501T010000Z',end:'20270501T040000Z',loc:'The Empress Palace Ballroom, 8166 128 St #201, Surrey, BC V3W 1R1'},   /* Apr 30, 6:00 PM PDT */
+    wedding:{title:'Wedding Ceremony',start:'20270502T160000Z',end:'20270502T190000Z',loc:'Akali Singh Sikh Society, 1890 Skeena St, Vancouver, BC V5M 4L3'} /* May 2, 9:00 AM PDT */
   };
   function esc(s){return s.replace(/\\/g,'\\\\').replace(/,/g,'\\,').replace(/;/g,'\\;')}
   document.querySelectorAll('[data-ev]').forEach(function(b){
@@ -217,7 +235,7 @@ address b{display:block;font-weight:500;color:var(--ivory)}
       var k=b.getAttribute('data-ev'), e=EV[k], now=new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');
       var ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Virk Sangha Wedding//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH','BEGIN:VEVENT',
         'UID:'+k+'-2027@virk-sangha-wedding','DTSTAMP:'+now,'DTSTART:'+e.start,'DTEND:'+e.end,
-        'SUMMARY:'+esc(e.title+' – Rajdeep & Inderjeet'),'LOCATION:'+esc(e.loc),'END:VEVENT','END:VCALENDAR'].join('\r\n');
+        'SUMMARY:'+esc(e.title+' â€“ Rajdeep & Inderjeet'),'LOCATION:'+esc(e.loc),'END:VEVENT','END:VCALENDAR'].join('\r\n');
       var blob=new Blob([ics],{type:'text/calendar;charset=utf-8'}), a=document.createElement('a');
       a.href=URL.createObjectURL(blob);a.download=k+'.ics';document.body.appendChild(a);a.click();
       setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);
