@@ -30,7 +30,8 @@ html,body{height:100%;overflow:hidden;background:#2a1809;color:var(--ivory);font
 /* PAGE 1: COVER */
 #p1{background-image:url('photo-output.jpeg');background-position:center 10%;align-items:flex-end}
 #p1::before{background:linear-gradient(to top,rgba(22,10,3,.94) 0%,rgba(22,10,3,.8) 36%,rgba(22,10,3,.3) 60%,rgba(22,10,3,0) 74%),linear-gradient(rgba(22,10,3,.35),rgba(22,10,3,0) 18%)}
-#p1 .inner{display:flex;flex-direction:column;align-items:center;max-width:850px;padding-bottom:clamp(36px,7vh,64px)}
+#p1{padding-bottom:calc(env(safe-area-inset-bottom) + 14px)}
+#p1 .inner{display:flex;flex-direction:column;align-items:center;max-width:850px;padding-bottom:clamp(26px,3.5vh,34px)}
 
 .gurbani{
   font-family:'Noto Serif Gurmukhi','Noto Sans Gurmukhi',serif;font-weight:400;
