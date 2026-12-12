@@ -3,26 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title> Wedding Invitation </title>
+<title>Rajdeep Kaur Virk &amp; Inderjeet Singh Sangha</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-/* OPTIONAL: if you own the Le Jour Serif font file, save it as LeJourSerif.otf
-   next to this file and it is used automatically. Otherwise Bodoni Moda is used. */
-@font-face{
-  font-family:"Le Jour Serif";
-  src:local("Le Jour Serif"),url("LeJourSerif.otf") format("opentype");
-  font-display:swap;
-}
-
 :root{
   --ivory:#fbf3e4; --cream:#f3e4c8; --champagne:#e8cf9b; --gold:#c9a45c; --antique:#a8803a;
   --amber:#d99a4e; --bronze:#4a2a12;
 
-  /* FONT SYSTEM: one serif for names + headings, DM Sans for everything else */
-  --display:'Le Jour Serif','Bodoni Moda',Georgia,serif;
-  --script:var(--display);
+  /* FONT SYSTEM: Pinyon Script for names + headings, Cormorant Garamond for serif text, DM Sans for small text and numbers */
+  --script:'Pinyon Script','Great Vibes',cursive;
+  --display:'Cormorant Garamond',Georgia,serif;
   --serif:var(--display);
   --sans:'DM Sans',Arial,sans-serif;
 }
@@ -51,20 +43,20 @@ html,body{height:100%;overflow:hidden;background:#2a1809;color:var(--ivory);font
   color:var(--cream);margin-bottom:clamp(10px,2vh,18px);
 }
 .names{
-  font-family:var(--display);font-weight:400;text-transform:uppercase;
-  color:var(--ivory);line-height:1.2;letter-spacing:.04em;white-space:nowrap;
-  font-size:clamp(1rem,4.4vw,2.9rem);margin:0;
+  font-family:var(--script);font-weight:400;text-transform:none;
+  color:var(--ivory);line-height:1.12;letter-spacing:0;white-space:nowrap;
+  font-size:clamp(1.5rem,8.2vw,6rem);margin:.3em 0 .1em;
   text-shadow:0 2px 22px rgba(15,7,2,.85);
 }
 .amp{
-  font-family:var(--sans);font-weight:300;color:var(--champagne);
-  font-size:clamp(.8rem,3vw,1.2rem);line-height:1;margin:clamp(8px,1.6vh,14px) 0;
+  font-family:var(--script);font-weight:400;color:var(--champagne);
+  font-size:clamp(1.8rem,7vw,4rem);line-height:1;margin:.05em 0;
 }
 #p1 .rule{margin:clamp(12px,2.4vh,22px) auto}
 #p1 .inner>*{opacity:0;animation:rise 1.2s ease forwards}
 #p1 .inner>:nth-child(1){animation-delay:0.20s}#p1 .inner>:nth-child(2){animation-delay:0.50s}#p1 .inner>:nth-child(3){animation-delay:0.80s}#p1 .inner>:nth-child(4){animation-delay:1.10s}#p1 .inner>:nth-child(5){animation-delay:1.40s}#p1 .inner>:nth-child(6){animation-delay:1.70s}#p1 .inner>:nth-child(7){animation-delay:2.00s}
 @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@media (max-width:390px){#p1{padding-left:14px;padding-right:14px}}
+@media (max-width:390px){.names{font-size:clamp(1.35rem,7.8vw,2.1rem)}#p1{padding-left:14px;padding-right:14px}}
 
 #p2{background-image:url('IMG_0658.jpeg');background-position:center}
 #p2::before{background:radial-gradient(ellipse at center,rgba(40,20,8,.5) 0%,rgba(40,20,8,.3) 100%)}
@@ -76,9 +68,9 @@ html,body{height:100%;overflow:hidden;background:#2a1809;color:var(--ivory);font
 
 .rule{width:min(220px,50%);height:1px;margin:clamp(14px,3vh,28px) auto;background:linear-gradient(90deg,transparent,var(--gold),transparent);border:0}
 .date{font-family:var(--sans);font-weight:400;letter-spacing:.34em;text-transform:uppercase;font-size:clamp(.72rem,2.4vw,1rem);color:var(--ivory)}
-h2{font-family:var(--display);font-weight:400;color:var(--ivory)}
-.h-script{font-family:var(--display);font-weight:400;letter-spacing:.03em;font-size:clamp(1.8rem,7.4vw,3.8rem);line-height:1.15;color:var(--ivory)}
-.sub{font-family:var(--sans);font-weight:300;font-size:clamp(.85rem,2.9vw,1.05rem);letter-spacing:.04em;line-height:1.7;color:var(--champagne);margin-top:.9em}
+h2{font-family:var(--display);font-weight:500;color:var(--ivory)}
+.h-script{font-family:var(--script);font-weight:400;letter-spacing:0;font-size:clamp(2.8rem,11vw,5.5rem);line-height:1.1;color:var(--ivory)}
+.sub{font-family:var(--display);font-weight:400;font-style:italic;font-size:clamp(1.05rem,3.4vw,1.45rem);line-height:1.4;color:var(--champagne);margin-top:.4em}
 
 /* countdown */
 .cd{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(8px,2.5vw,28px);margin:clamp(22px,5vh,48px) auto 0;max-width:720px}
@@ -95,7 +87,7 @@ h2{font-family:var(--display);font-weight:400;color:var(--ivory)}
 .events{display:flex;flex-direction:column;align-items:center;gap:clamp(10px,2.2vh,22px);margin-top:clamp(10px,2.5vh,26px);
   background:rgba(48,26,10,.38);border:1px solid rgba(232,207,155,.35);padding:clamp(14px,3vh,34px) clamp(14px,4vw,40px);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
 .event{flex:1;display:flex;flex-direction:column;align-items:center;max-width:420px}
-.event h2{font-size:clamp(1.6rem,6vw,2.6rem);letter-spacing:.03em}
+.event h2{font-size:clamp(1.6rem,6vw,2.6rem);letter-spacing:.02em}
 .ev-date{font-size:clamp(.7rem,2.3vw,.9rem);letter-spacing:.18em;text-transform:uppercase;margin-top:.6em;color:var(--ivory)}
 .ev-time{font-family:var(--sans);font-weight:400;font-size:clamp(.95rem,3.2vw,1.2rem);letter-spacing:.1em;color:var(--champagne);margin:.3em 0 .7em}
 address{font-style:normal;font-size:clamp(.8rem,2.7vw,.95rem);line-height:1.6;color:var(--cream);overflow-wrap:anywhere}
@@ -110,11 +102,11 @@ address b{display:block;font-weight:500;color:var(--ivory)}
 #p4{align-items:stretch}
 #p4 .inner{display:flex;flex-direction:column;justify-content:space-between;height:100%;max-width:760px;margin:0 auto}
 .closing{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center}
-.closing .sub{max-width:460px;font-size:clamp(.95rem,3.3vw,1.2rem);line-height:1.8}
+.closing .sub{max-width:480px;font-size:clamp(1.15rem,4vw,1.7rem);line-height:1.5}
 .sign .rule{margin:0 auto clamp(10px,2vh,18px)}
-.sign-note{font-family:var(--sans);font-weight:400;font-size:clamp(.58rem,2vw,.72rem);letter-spacing:.2em;text-transform:uppercase;color:var(--champagne);margin-bottom:clamp(12px,2vh,18px)}
+.sign-note{font-family:var(--display);font-style:italic;font-size:clamp(.95rem,3vw,1.15rem);color:var(--champagne);margin-bottom:clamp(10px,2vh,16px)}
 .sign-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px clamp(10px,4vw,40px);padding-bottom:6px}
-.person h2{font-size:clamp(.95rem,3.8vw,1.45rem);letter-spacing:.02em;line-height:1.25}
+.person h2{font-size:clamp(1.05rem,4.2vw,1.55rem);letter-spacing:0;line-height:1.25}
 .person a{display:inline-block;margin-top:.5em;font-weight:300;letter-spacing:.06em;font-size:clamp(.85rem,3.4vw,1.05rem);color:var(--champagne);text-decoration:none;border-bottom:1px solid rgba(201,164,92,.6);padding-bottom:2px;white-space:nowrap}
 
 /* nav */
@@ -157,7 +149,7 @@ address b{display:block;font-weight:500;color:var(--ivory)}
 <section class="page" id="p2" aria-label="Countdown">
   <div class="inner t-shadow">
     <h2 class="h-script">Save the Date</h2>
-    <p class="sub">We cannot wait to celebrate with you! </p>
+    <p class="sub">We cannot wait to celebrate with you. The countdown to forever begins...</p>
     <div class="cd" role="timer" aria-live="off">
       <div class="unit"><svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="46"/><circle class="bar" id="rd" cx="50" cy="50" r="46"/></svg><span class="num" id="d">00</span><span class="lab">Days</span></div>
       <div class="unit"><svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="46"/><circle class="bar" id="rh" cx="50" cy="50" r="46"/></svg><span class="num" id="h">00</span><span class="lab">Hours</span></div>
@@ -207,7 +199,7 @@ address b{display:block;font-weight:500;color:var(--ivory)}
       <p class="sign-note">For questions or additional details, please contact:</p>
       <div class="sign-grid">
         <div class="person"><h2>Parwinder Singh Virk</h2><a href="tel:9478617047">947-861-7047</a></div>
-        <div class="person"><h2>Kamaldeep Singh Virk</h2><a href="tel:9053797599">905-379-7599</a></div>
+        <div class="person"><h2>Kamaldeep Virk</h2><a href="tel:9053797599">905-379-7599</a></div>
       </div>
     </footer>
   </div>
